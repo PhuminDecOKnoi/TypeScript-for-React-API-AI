@@ -2,25 +2,25 @@
 
 > GitHub-ready learning and prototype repository for **TypeScript 7**, **React 19**, **API integration**, runtime validation, testing, and typed AI workflow practice.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-blue)
-![React](https://img.shields.io/badge/React-19.2.8-61dafb)
-![Vite](https://img.shields.io/badge/Vite-8.1.5-646cff)
+![TypeScript](https://img.shields.io/badge/TypeScript-7.1.2-blue)
+![React](https://img.shields.io/badge/React-19.3.1-61dafb)
+![Vite](https://img.shields.io/badge/Vite-8.4.6-646cff)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ## Repository Version
 
-| Field | Value |
-|---|---|
-| Repository | `PhuminDecOKnoi/TypeScript-for-React-API-AI` |
-| Project Version | `v1.1.0-ts7.0-react19-vite8-2026.07.26` |
-| Documentation Reference | `v2.1.0-ref-2026.07.26` |
-| TypeScript | `7.0.2` |
-| React / React DOM | `19.2.8` |
-| Vite | `8.1.5` |
-| React plugin | `@vitejs/plugin-react 6.0.3` |
-| Validation | `Zod 4.4.3` |
-| License | `MIT License` |
-| Naming Standard | lowercase kebab-case for packages, folders, and docs |
+| Field                   | Value                                                |
+| ----------------------- | ---------------------------------------------------- |
+| Repository              | `PhuminDecOKnoi/TypeScript-for-React-API-AI`         |
+| Project Version         | `v1.2.0-ts7.1-react19-vite8-2026.12.25`              |
+| Documentation Reference | `v1.2.0-ref-2026.12.25`                              |
+| TypeScript              | `7.1.2`                                              |
+| React / React DOM       | `19.3.1`                                             |
+| Vite                    | `8.4.6`                                              |
+| React plugin            | `@vitejs/plugin-react 6.4.0`                         |
+| Validation              | `Zod 4.6.7`                                          |
+| License                 | `MIT License`                                        |
+| Naming Standard         | lowercase kebab-case for packages, folders, and docs |
 
 ## Overview
 
@@ -38,7 +38,8 @@ This repository demonstrates a modern TypeScript and React workflow with:
 ## Quick Start
 
 ```bash
-npm install
+npm ci
+npm run setup:lint
 npm run dev
 ```
 
@@ -54,19 +55,19 @@ npm run build
 
 ## Current Stable Toolchain
 
-| Category | Package | Version |
-|---|---|---:|
-| Language | `typescript` | `7.0.2` |
-| UI | `react` | `19.2.8` |
-| DOM renderer | `react-dom` | `19.2.8` |
-| Build tool | `vite` | `8.1.5` |
-| React build plugin | `@vitejs/plugin-react` | `6.0.3` |
-| Validation | `zod` | `4.4.3` |
-| Lint | `eslint` | `10.7.0` |
-| TypeScript lint | `typescript-eslint` | `8.65.0` |
-| Formatting | `prettier` | `3.9.6` |
-| Testing | `vitest` | `4.1.10` |
-| React testing | `@testing-library/react` | `16.3.2` |
+| Category           | Package                  |   Version |
+| ------------------ | ------------------------ | --------: |
+| Language           | `typescript`             |   `7.1.2` |
+| UI                 | `react`                  |  `19.3.1` |
+| DOM renderer       | `react-dom`              |  `19.3.1` |
+| Build tool         | `vite`                   |   `8.4.6` |
+| React build plugin | `@vitejs/plugin-react`   |   `6.4.0` |
+| Validation         | `zod`                    |   `4.6.7` |
+| Lint               | `eslint`                 | `10.17.0` |
+| TypeScript lint    | `typescript-eslint`      |  `8.77.0` |
+| Formatting         | `prettier`               |  `3.10.3` |
+| Testing            | `vitest`                 |   `5.1.2` |
+| React testing      | `@testing-library/react` |  `16.3.3` |
 
 See [`docs/version-matrix.md`](docs/version-matrix.md) for the full dependency list.
 
@@ -111,17 +112,17 @@ See [`docs/version-matrix.md`](docs/version-matrix.md) for the full dependency l
 
 ## React and TypeScript Learning Scope
 
-| Module | Topic | Output |
-|---:|---|---|
-| 1 | TypeScript 7 strict setup | `tsconfig.json` |
-| 2 | React 19 function components | typed props and state |
-| 3 | React events, refs, actions, and optimistic UI | modern React APIs |
-| 4 | API integration | typed fetch service |
-| 5 | Runtime validation | Zod schemas and inferred types |
-| 6 | AI workflow modeling | typed request/response objects |
-| 7 | Tooling and plugins | Vite, ESLint, Prettier |
-| 8 | Testing | Vitest and Testing Library |
-| 9 | GitHub standards | README, CHANGELOG, CONTRIBUTING, REFERENCE |
+| Module | Topic                                          | Output                                     |
+| -----: | ---------------------------------------------- | ------------------------------------------ |
+|      1 | TypeScript 7 strict setup                      | `tsconfig.json`                            |
+|      2 | React 19 function components                   | typed props and state                      |
+|      3 | React events, refs, actions, and optimistic UI | modern React APIs                          |
+|      4 | API integration                                | typed fetch service                        |
+|      5 | Runtime validation                             | Zod schemas and inferred types             |
+|      6 | AI workflow modeling                           | typed request/response objects             |
+|      7 | Tooling and plugins                            | Vite, ESLint, Prettier                     |
+|      8 | Testing                                        | Vitest and Testing Library                 |
+|      9 | GitHub standards                               | README, CHANGELOG, CONTRIBUTING, REFERENCE |
 
 ## Naming Standard
 
@@ -141,3 +142,11 @@ See [`docs/update-policy.md`](docs/update-policy.md).
 ## License
 
 Released under the **MIT License**. The code and learning material may be used, copied, modified, and distributed under the license terms.
+
+## Version audit — 2026-12-25
+
+- TypeScript 7.1.2: native compiler; ES2026 target/lib available, but ES2022 retained for runtime compatibility. The redesigned programmatic API is not a drop-in replacement for the older compiler API.
+- Node.js 24 LTS (24.15+); use the committed lockfile with npm ci.
+- [TypeScript 7.1 release notes](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/).
+
+The compiler uses TypeScript 7.1.2; ESLint is isolated in tooling/lint with TypeScript 6.0.3 because typescript-eslint 8.77.0 requires TypeScript <6.1. Run `npm run setup:lint` after npm ci. Node typings track Node 24 rather than the latest Node 26 declarations.

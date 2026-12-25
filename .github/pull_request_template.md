@@ -2,7 +2,7 @@
 
 ## What changed?
 
-- 
+-
 
 ## Type of change
 
