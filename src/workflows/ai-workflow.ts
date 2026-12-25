@@ -11,9 +11,7 @@ export interface AiSummaryResponse {
   generatedAt: string
 }
 
-export function createAiSummary(
-  request: AiSummaryRequest,
-): AiSummaryResponse {
+export function createAiSummary(request: AiSummaryRequest): AiSummaryResponse {
   return {
     success: true,
     summary: `Summary (${request.tone}): ${request.topic}`,

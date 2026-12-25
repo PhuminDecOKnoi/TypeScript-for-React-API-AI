@@ -1,0 +1,5 @@
+LICENSE
+dist/
+coverage/
+node_modules/
+tooling/lint/node_modules/

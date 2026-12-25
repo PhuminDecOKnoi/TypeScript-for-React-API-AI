@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0] - 2026-12-25
+
+- Refresh course examples and reference metadata for TypeScript 7.1.2.
+- Add reproducible dependency lock and regression coverage.
+
+- Isolate lint compiler compatibility and update React/Vite/test stack.
+
 All notable changes to this repository are documented in this file.
 
 ## [v1.1.0-ts7.0-react19-vite8-2026.07.26] - 2026-07-26

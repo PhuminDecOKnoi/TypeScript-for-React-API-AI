@@ -1,15 +1,34 @@
 import { useMemo, useState } from "react"
+import { fetchUser, type ApiUser } from "./services/api-client"
 import { UserCard } from "./components/user-card"
 import { createAiSummary } from "./workflows/ai-workflow"
 
 const VERSION_STACK = [
-  "TypeScript 7.0.2",
-  "React 19.2.8",
-  "Vite 8.1.5",
-  "Zod 4.4.3",
+  "TypeScript 7.1.2",
+  "React 19.3.1",
+  "Vite 8.4.6",
+  "Zod 4.6.7",
 ] as const
 
+type ApiState =
+  | { status: "idle" | "loading" }
+  | { status: "success"; user: ApiUser }
+  | { status: "error"; message: string }
+
 export function App() {
+  // เก็บสถานะ API แบบ union เพื่อป้องกัน loading และ error พร้อมกัน
+  const [apiState, setApiState] = useState<ApiState>({ status: "idle" })
+  async function loadUser() {
+    setApiState({ status: "loading" })
+    try {
+      setApiState({ status: "success", user: await fetchUser(1) })
+    } catch (error: unknown) {
+      setApiState({
+        status: "error",
+        message: error instanceof Error ? error.message : "Unexpected error",
+      })
+    }
+  }
   const [topic, setTopic] = useState("TypeScript with React")
 
   const summary = useMemo(
@@ -44,6 +63,24 @@ export function App() {
           role="TypeScript learner"
           skills={["React", "API", "AI workflow"]}
         />
+      </section>
+
+      <section className="panel">
+        <h2>Validated API example</h2>
+        <button
+          type="button"
+          disabled={apiState.status === "loading"}
+          onClick={() => void loadUser()}
+        >
+          Load sample user
+        </button>
+        {apiState.status === "loading" && <p role="status">Loading…</p>}
+        {apiState.status === "success" && (
+          <p role="status">
+            {apiState.user.name} ({apiState.user.email})
+          </p>
+        )}
+        {apiState.status === "error" && <p role="alert">{apiState.message}</p>}
       </section>
 
       <section className="panel">

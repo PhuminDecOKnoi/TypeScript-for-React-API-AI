@@ -43,31 +43,31 @@ This document defines the current structure for `PhuminDecOKnoi/TypeScript-for-R
 
 ## Folder Purpose
 
-| Path | Purpose |
-|---|---|
-| `.github/` | GitHub collaboration templates and future workflow files |
-| `docs/` | Version, architecture, naming, plugin, and maintenance documentation |
-| `src/components/` | React components and component tests |
-| `src/services/` | API and external-system integration logic |
-| `src/workflows/` | Typed AI and business workflow models |
-| `src/test/` | Shared test setup |
-| `dist/` | Vite production build output; ignored by Git |
-| `node_modules/` | Installed dependencies; ignored by Git |
+| Path              | Purpose                                                              |
+| ----------------- | -------------------------------------------------------------------- |
+| `.github/`        | GitHub collaboration templates and future workflow files             |
+| `docs/`           | Version, architecture, naming, plugin, and maintenance documentation |
+| `src/components/` | React components and component tests                                 |
+| `src/services/`   | API and external-system integration logic                            |
+| `src/workflows/`  | Typed AI and business workflow models                                |
+| `src/test/`       | Shared test setup                                                    |
+| `dist/`           | Vite production build output; ignored by Git                         |
+| `node_modules/`   | Installed dependencies; ignored by Git                               |
 
 ## Root File Purpose
 
-| File | Purpose |
-|---|---|
-| `index.html` | Vite HTML entry document |
-| `vite.config.ts` | Vite, React plugin, and Vitest configuration |
-| `eslint.config.js` | ESLint flat configuration |
-| `package.json` | npm package metadata, dependency baseline, and scripts |
-| `tsconfig.json` | TypeScript 7 strict React configuration |
-| `README.md` | Main project landing page |
-| `REFERENCE.md` | Version and repository governance register |
-| `CHANGELOG.md` | Change history |
-| `CONTRIBUTING.md` | Contribution workflow |
-| `LICENSE` | MIT License |
+| File               | Purpose                                                |
+| ------------------ | ------------------------------------------------------ |
+| `index.html`       | Vite HTML entry document                               |
+| `vite.config.ts`   | Vite, React plugin, and Vitest configuration           |
+| `eslint.config.js` | ESLint flat configuration                              |
+| `package.json`     | npm package metadata, dependency baseline, and scripts |
+| `tsconfig.json`    | TypeScript 7 strict React configuration                |
+| `README.md`        | Main project landing page                              |
+| `REFERENCE.md`     | Version and repository governance register             |
+| `CHANGELOG.md`     | Change history                                         |
+| `CONTRIBUTING.md`  | Contribution workflow                                  |
+| `LICENSE`          | MIT License                                            |
 
 ## Maintenance Rule
 

@@ -33,26 +33,26 @@ projectStructure.md
 
 ## File Naming Rules
 
-| File Type | Standard | Example |
-|---|---|---|
-| Markdown docs | lowercase kebab-case | `project-structure.md` |
-| TypeScript files | lowercase kebab-case | `api-client.ts` |
-| React components | lowercase kebab-case | `user-card.tsx` |
-| Test files | source name + `.test.ts` | `api-client.test.ts` |
-| Config files | ecosystem standard | `package.json`, `tsconfig.json` |
+| File Type        | Standard                 | Example                         |
+| ---------------- | ------------------------ | ------------------------------- |
+| Markdown docs    | lowercase kebab-case     | `project-structure.md`          |
+| TypeScript files | lowercase kebab-case     | `api-client.ts`                 |
+| React components | lowercase kebab-case     | `user-card.tsx`                 |
+| Test files       | source name + `.test.ts` | `api-client.test.ts`            |
+| Config files     | ecosystem standard       | `package.json`, `tsconfig.json` |
 
 ---
 
 ## Code Naming Rules
 
-| Code Element | Standard | Example |
-|---|---|---|
-| Variables | camelCase | `userName` |
-| Functions | camelCase | `fetchUserProfile()` |
-| Types | PascalCase | `UserProfile` |
-| Interfaces | PascalCase | `ApiResponse` |
-| React components | PascalCase in code | `UserCard` |
-| Constants | UPPER_SNAKE_CASE when truly constant | `API_BASE_URL` |
+| Code Element     | Standard                             | Example              |
+| ---------------- | ------------------------------------ | -------------------- |
+| Variables        | camelCase                            | `userName`           |
+| Functions        | camelCase                            | `fetchUserProfile()` |
+| Types            | PascalCase                           | `UserProfile`        |
+| Interfaces       | PascalCase                           | `ApiResponse`        |
+| React components | PascalCase in code                   | `UserCard`           |
+| Constants        | UPPER_SNAKE_CASE when truly constant | `API_BASE_URL`       |
 
 ---
 

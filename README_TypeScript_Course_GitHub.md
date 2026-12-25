@@ -4,28 +4,28 @@
 
 > เอกสารหลักสูตรฉบับปรับปรุงใหม่สำหรับ repository `PhuminDecOKnoi/TypeScript-for-React-API-AI` ออกแบบให้ใช้เป็น GitHub course outline, teaching notes, workshop guide และเอกสารอ้างอิงภายในทีมได้
 
-![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-blue)
-![React](https://img.shields.io/badge/React-19.2.8-61dafb)
-![Vite](https://img.shields.io/badge/Vite-8.1.5-646cff)
+![TypeScript](https://img.shields.io/badge/TypeScript-7.1.2-blue)
+![React](https://img.shields.io/badge/React-19.3.1-61dafb)
+![Vite](https://img.shields.io/badge/Vite-8.4.6-646cff)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ---
 
 ## 📌 Document Version
 
-| Field | Value |
-|---|---|
-| Course Title | `TypeScript Course for React, API and AI` |
-| Course Version | `v2.0.0-ts7.0-react19-vite8-2026.07.26` |
-| Documentation Reference | `v2.1.0-ref-2026.07.26` |
-| TypeScript | `7.0.2` |
-| React / React DOM | `19.2.8` |
-| Vite | `8.1.5` |
-| React Plugin | `@vitejs/plugin-react 6.0.3` |
-| Runtime Validation | `Zod 4.4.3` |
-| Testing | `Vitest 4.1.10 / React Testing Library 16.3.2` |
-| License | `MIT License` |
-| Naming Standard | `lowercase-kebab-case` for files, folders and package names |
+| Field                   | Value                                                       |
+| ----------------------- | ----------------------------------------------------------- |
+| Course Title            | `TypeScript Course for React, API and AI`                   |
+| Course Version          | `v1.2.0-ts7.1-react19-vite8-2026.12.25`                     |
+| Documentation Reference | `v1.2.0-ref-2026.12.25`                                     |
+| TypeScript              | `7.1.2`                                                     |
+| React / React DOM       | `19.3.1`                                                    |
+| Vite                    | `8.4.6`                                                     |
+| React Plugin            | `@vitejs/plugin-react 6.4.0`                                |
+| Runtime Validation      | `Zod 4.6.7`                                                 |
+| Testing                 | `Vitest 5.1.2 / React Testing Library 16.3.3`               |
+| License                 | `MIT License`                                               |
+| Naming Standard         | `lowercase-kebab-case` for files, folders and package names |
 
 ---
 
@@ -70,31 +70,32 @@
 
 ## 🛠️ Current Stable Toolchain
 
-| Category | Package | Version |
-|---|---|---:|
-| Language | `typescript` | `7.0.2` |
-| UI | `react` | `19.2.8` |
-| DOM renderer | `react-dom` | `19.2.8` |
-| Build tool | `vite` | `8.1.5` |
-| React build plugin | `@vitejs/plugin-react` | `6.0.3` |
-| Runtime validation | `zod` | `4.4.3` |
-| Lint | `eslint` | `10.7.0` |
-| TypeScript lint | `typescript-eslint` | `8.65.0` |
-| React Hooks lint | `eslint-plugin-react-hooks` | `7.1.1` |
-| React Refresh lint | `eslint-plugin-react-refresh` | `0.5.3` |
-| Formatter | `prettier` | `3.9.6` |
-| Test runner | `vitest` | `4.1.10` |
-| React testing | `@testing-library/react` | `16.3.2` |
-| Test DOM | `jsdom` | `29.1.1` |
+| Category           | Package                       |   Version |
+| ------------------ | ----------------------------- | --------: |
+| Language           | `typescript`                  |   `7.1.2` |
+| UI                 | `react`                       |  `19.3.1` |
+| DOM renderer       | `react-dom`                   |  `19.3.1` |
+| Build tool         | `vite`                        |   `8.4.6` |
+| React build plugin | `@vitejs/plugin-react`        |   `6.4.0` |
+| Runtime validation | `zod`                         |   `4.6.7` |
+| Lint               | `eslint`                      | `10.17.0` |
+| TypeScript lint    | `typescript-eslint`           |  `8.77.0` |
+| React Hooks lint   | `eslint-plugin-react-hooks`   |   `7.1.1` |
+| React Refresh lint | `eslint-plugin-react-refresh` |   `0.5.8` |
+| Formatter          | `prettier`                    |  `3.10.3` |
+| Test runner        | `vitest`                      |   `5.1.2` |
+| React testing      | `@testing-library/react`      |  `16.3.3` |
+| Test DOM           | `jsdom`                       |  `31.3.0` |
 
-> TypeScript 7 เป็น native port ที่พัฒนาด้วย Go และให้ประสิทธิภาพการตรวจชนิดข้อมูลสูงขึ้นมาก อย่างไรก็ตาม TypeScript 7.0 ยังไม่มี stable programmatic compiler API ดังนั้นเครื่องมือบางประเภทที่ฝัง TypeScript compiler โดยตรงอาจยังต้องใช้ TypeScript 6 compatibility path
+> TypeScript 7 เป็น native port ที่พัฒนาด้วย Go และให้ประสิทธิภาพการตรวจชนิดข้อมูลสูงขึ้นมาก อย่างไรก็ตาม TypeScript 7.1 มี programmatic API แบบใหม่ แต่ไม่รับประกันความเข้ากันได้กับ API เดิม ดังนั้นเครื่องมือบางประเภทที่ฝัง TypeScript compiler โดยตรงอาจยังต้องใช้ TypeScript 6 compatibility path
 
 ---
 
 ## ⚙️ การติดตั้งและใช้งาน
 
 ```bash
-npm install
+npm ci
+npm run setup:lint
 npm run dev
 ```
 
@@ -114,6 +115,8 @@ npm run build
 
 ## Module 1 — TypeScript 7 Project Foundation
 
+> **2026.12 review:** ใช้ TypeScript 7.1.2 กับ ES2022 target; ES2026 lib ต้องตรวจ runtime ก่อนใช้
+
 ### หัวข้อ
 
 - TypeScript 7 toolchain
@@ -126,7 +129,7 @@ npm run build
 
 ```ts
 const courseName: string = "TypeScript for React API AI"
-const courseVersion: string = "v2.0.0-ts7.0-react19-vite8-2026.07.26"
+const courseVersion: string = "v1.2.0-ts7.1-react19-vite8-2026.12.25"
 
 function getCourseLabel(name: string, version: string): string {
   return `${name} (${version})`
@@ -138,6 +141,8 @@ console.log(getCourseLabel(courseName, courseVersion))
 ---
 
 ## Module 2 — Type System and Object Modeling
+
+> **2026.12 review:** ใช้ readonly และ discriminated union; ตรวจ type ที่ boundary
 
 ### หัวข้อ
 
@@ -176,6 +181,8 @@ const user: UserProfile = {
 
 ## Module 3 — Function, Class and Domain Object
 
+> **2026.12 review:** ใช้ class เมื่อจำเป็นต้องรักษา invariants; ใช้ function สำหรับ transformation
+
 ### หัวข้อ
 
 - typed parameters and return values
@@ -205,6 +212,8 @@ class ApiError extends Error {
 
 ## Module 4 — React 19 with TypeScript
 
+> **2026.12 review:** React 19.3 รองรับ ViewTransition แบบ stable; ไม่จำเป็นสำหรับ component พื้นฐาน
+
 ### หัวข้อ
 
 - function component
@@ -233,7 +242,9 @@ export function PromptForm({ title, onSubmitPrompt }: PromptFormProps) {
     setPrompt(event.target.value)
   }
 
-  async function handleSubmit(event: FormEvent<HTMLFormElement>): Promise<void> {
+  async function handleSubmit(
+    event: FormEvent<HTMLFormElement>,
+  ): Promise<void> {
     event.preventDefault()
     setLoading(true)
 
@@ -258,6 +269,8 @@ export function PromptForm({ title, onSubmitPrompt }: PromptFormProps) {
 
 ## Module 5 — React State Object and Workflow Modeling
 
+> **2026.12 review:** ใช้ state union และแยก loading, success, error
+
 ### หัวข้อ
 
 - discriminated union
@@ -278,6 +291,8 @@ type AsyncState<T> =
 ---
 
 ## Module 6 — API Integration and Runtime Validation
+
+> **2026.12 review:** ทดสอบ fetch ด้วย mocked response; HTTP error และ invalid payload ต้องถูกปฏิเสธ
 
 ### หัวข้อ
 
@@ -316,6 +331,8 @@ export async function fetchUser(userId: string): Promise<User> {
 
 ## Module 7 — AI Workflow Object Model
 
+> **2026.12 review:** ใช้ mock AI workflow; ไม่ฝัง secret และไม่อ้างว่าเรียก AI จริง
+
 ### หัวข้อ
 
 - prompt request model
@@ -348,6 +365,8 @@ interface AiProvider {
 
 ## Module 8 — React Plugin and Build Stack
 
+> **2026.12 review:** Vite 8.4 เพิ่มการควบคุมไฟล์; ไม่ปิด default filesystem protections
+
 ### หัวข้อ
 
 - Vite 8
@@ -369,6 +388,8 @@ export default defineConfig({
 
 ## Module 9 — ESLint and Team Coding Standard
 
+> **2026.12 review:** แยก ESLint + TS6.0.3 ใน tooling/lint เพื่อให้ peer dependency ถูกต้อง
+
 ### หัวข้อ
 
 - ESLint flat config
@@ -380,18 +401,20 @@ export default defineConfig({
 
 มาตรฐานการตั้งชื่อ:
 
-| Element | Standard | Example |
-|---|---|---|
-| Package/folder/docs | lowercase kebab-case | `api-client.ts` |
-| Variables/functions | camelCase | `fetchUserProfile()` |
-| Types/interfaces/classes | PascalCase | `UserProfile` |
-| Constants | UPPER_SNAKE_CASE | `API_BASE_URL` |
-| React component code | PascalCase | `UserCard` |
-| React component file | lowercase kebab-case | `user-card.tsx` |
+| Element                  | Standard             | Example              |
+| ------------------------ | -------------------- | -------------------- |
+| Package/folder/docs      | lowercase kebab-case | `api-client.ts`      |
+| Variables/functions      | camelCase            | `fetchUserProfile()` |
+| Types/interfaces/classes | PascalCase           | `UserProfile`        |
+| Constants                | UPPER_SNAKE_CASE     | `API_BASE_URL`       |
+| React component code     | PascalCase           | `UserCard`           |
+| React component file     | lowercase kebab-case | `user-card.tsx`      |
 
 ---
 
 ## Module 10 — Testing React and TypeScript
+
+> **2026.12 review:** Vitest 5 และ jest-dom 8; mock ภายใน test และ cleanup หลังทดสอบ
 
 ### หัวข้อ
 
@@ -418,6 +441,8 @@ describe("UserCard", () => {
 
 ## Module 11 — GitHub Workflow and CI
 
+> **2026.12 review:** ใช้ npm ci และ npm run setup:lint ก่อน quality gates; ไม่ merge อัตโนมัติ
+
 ### หัวข้อ
 
 - branch naming
@@ -431,6 +456,7 @@ CI quality gate:
 
 ```text
 npm ci
+npm run setup:lint
 npm run format:check
 npm run check
 npm run lint
@@ -441,6 +467,8 @@ npm run build
 ---
 
 ## Module 12 — Capstone Project
+
+> **2026.12 review:** ทดสอบ component, API และ mock AI workflow ก่อน build; แยก network live test จาก regression
 
 ### Project: React API AI Dashboard
 
@@ -474,13 +502,13 @@ src/
 
 ## 🧭 Learning Path
 
-| Week | Focus | Deliverable |
-|---:|---|---|
-| 1 | TypeScript 7 foundation and object model | typed models and functions |
-| 2 | React 19 and component typing | typed UI components |
-| 3 | API and Zod validation | safe API service |
-| 4 | AI workflow and async state | typed AI feature |
-| 5 | Testing, lint, formatting and CI | GitHub-ready project |
+| Week | Focus                                    | Deliverable                |
+| ---: | ---------------------------------------- | -------------------------- |
+|    1 | TypeScript 7 foundation and object model | typed models and functions |
+|    2 | React 19 and component typing            | typed UI components        |
+|    3 | API and Zod validation                   | safe API service           |
+|    4 | AI workflow and async state              | typed AI feature           |
+|    5 | Testing, lint, formatting and CI         | GitHub-ready project       |
 
 ---
 
@@ -517,7 +545,7 @@ setLoading(true)
 
 ## ⚠️ TypeScript 7 Compatibility Note
 
-TypeScript 7.0 เหมาะกับ TypeScript/React/Vite workflow ที่ใช้ compiler และ language server ตามปกติ แต่ยังไม่มี stable programmatic compiler API ในรุ่น 7.0 เครื่องมือที่ embed compiler เช่นบาง workflow ของ Vue, Astro, Svelte, MDX หรือ Angular อาจยังต้องใช้ TypeScript 6 compatibility path จนกว่า ecosystem จะรองรับเต็มรูปแบบ
+TypeScript 7.1 เหมาะกับ TypeScript/React/Vite workflow ที่ใช้ compiler และ language server ตามปกติ แต่มี programmatic API แบบใหม่ในรุ่น 7.1 ซึ่งไม่รับประกันความเข้ากันได้กับ API เดิม เครื่องมือที่ embed compiler เช่นบาง workflow ของ Vue, Astro, Svelte, MDX หรือ Angular อาจยังต้องใช้ TypeScript 6 compatibility path จนกว่า ecosystem จะรองรับเต็มรูปแบบ
 
 ---
 
@@ -529,11 +557,11 @@ TypeScript 7.0 เหมาะกับ TypeScript/React/Vite workflow ที่
 
 ## ✅ Course Update Summary
 
-- Updated from the previous TypeScript course outline to TypeScript `7.0.2`
-- Added React `19.2.8` and Vite `8.1.5`
+- Updated from the previous TypeScript course outline to TypeScript `7.1.2`
+- Added React `19.3.1` and Vite `8.4.6`
 - Added typed React props, state, events and refs
 - Added object, interface, class and domain modeling guidance
-- Added API boundary validation with Zod `4.4.3`
+- Added API boundary validation with Zod `4.6.7`
 - Added typed AI workflow patterns
 - Added ESLint, Prettier, Vitest and Testing Library modules
 - Added GitHub Actions and version-governance practices
@@ -541,4 +569,12 @@ TypeScript 7.0 เหมาะกับ TypeScript/React/Vite workflow ที่
 
 ---
 
-**Current Course Version:** `v2.0.0-ts7.0-react19-vite8-2026.07.26`
+**Current Course Version:** `v1.2.0-ts7.1-react19-vite8-2026.12.25`
+
+## Version audit — 2026-12-25
+
+- TypeScript 7.1.2: native compiler; ES2026 target/lib available, but ES2022 retained for runtime compatibility. The redesigned programmatic API is not a drop-in replacement for the older compiler API.
+- Node.js 24 LTS (24.15+); use the committed lockfile with npm ci.
+- [TypeScript 7.1 release notes](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/).
+
+The compiler uses TypeScript 7.1.2; ESLint is isolated in tooling/lint with TypeScript 6.0.3 because typescript-eslint 8.77.0 requires TypeScript <6.1. Run `npm run setup:lint` after npm ci. Node typings track Node 24 rather than the latest Node 26 declarations.

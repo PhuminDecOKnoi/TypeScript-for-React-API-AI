@@ -15,7 +15,8 @@ Review stable releases for TypeScript, React, React DOM, Vite, plugins, linting,
 ## Validation workflow
 
 ```bash
-npm install
+npm ci
+npm run setup:lint
 npm run format:check
 npm run check
 npm run lint
